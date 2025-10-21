@@ -1,0 +1,32 @@
+### 🟢 GET - Obtener todos los items
+GET http://localhost:3000/api/items
+Content-Type: application/json
+
+###
+
+### 🟡 POST - Crear un nuevo item
+POST http://localhost:3000/api/items
+Content-Type: application/json
+
+{
+  "name": "Camisa negra",
+  "description": "Camisa de algodón premium",
+  "price": 50
+}
+
+###
+
+### 🟠 PUT - Actualizar un item
+PUT http://localhost:3000/api/items/ID_DEL_ITEM
+Content-Type: application/json
+
+{
+  "name": "Camisa negra actualizada",
+  "price": 60
+}
+
+###
+
+### 🔴 DELETE - Eliminar un item
+DELETE http://localhost:3000/api/items/ID_DEL_ITEM
+Content-Type: application/json

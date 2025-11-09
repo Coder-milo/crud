@@ -181,7 +181,8 @@ export default function HomePage() {
                 className="flex justify-between items-center bg-black/60 border border-green-500/30 rounded-lg px-4 py-2 hover:border-green-400 transition-all"
               >
                 <div>
-                  <b className="text-green-400">{item.name}</b> — ${item.price}
+                  <b className="text-green-400">{item.name}</b> — <span className="text-white">${item.price}</span>
+
                   <br />
                   <span className="text-gray-400 text-sm">
                     {item.description || "Sin descripción"}
